@@ -114,3 +114,58 @@ button {
 .card-subtext {
     text-align: center;
 }
+
+.quote {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #e5e7eb;
+    padding: 150px 500px 150px 500px;
+}
+
+.quote-text {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+}
+
+.quote-source {
+    font-weight: bolder;
+    font-size: 24px;
+    align-self: flex-end;
+}
+
+.cta-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 370px;
+    background-color: #3882f6;
+    padding: 50px 150px 50px 150px;
+    color: white;
+    border-radius: 20px;
+}
+
+.cta-text-header {
+    font-weight: bolder;
+    font-size: 27px;
+}
+
+.cta-button {
+    border: solid;
+    border-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1f2937;
+    color: white;
+    padding: 30px;
+}
